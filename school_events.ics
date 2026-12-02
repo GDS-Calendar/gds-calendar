@@ -6291,28 +6291,4 @@ DESCRIPTION:This optional workshop provides rising seniors with an oppor
 LOCATION:322
 ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
-BEGIN:VEVENT
-UID:4acb0101-a922-4749-934e-0ed05d804a74@gds.incidentiq.com
-SUMMARY:12th Grade Student College Essay Workshop
-DTSTART;TZID=America/New_York:20260609T080000
-DTEND;TZID=America/New_York:20260609T130000
-DESCRIPTION:This optional workshop provides rising seniors with an oppor
- tunity to kick-start work on their college essays. Students will leave the
-  workshop having brainstormed\, drafted\, and edited their main college es
- say.
-LOCATION:322
-ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
-END:VEVENT
-BEGIN:VEVENT
-UID:4d6362a9-5982-4e3d-9aa5-21ba7cc67b9c@gds.incidentiq.com
-SUMMARY:12th Grade Student College Essay Workshop
-DTSTART;TZID=America/New_York:20260608T080000
-DTEND;TZID=America/New_York:20260608T130000
-DESCRIPTION:This optional workshop provides rising seniors with an oppor
- tunity to kick-start work on their college essays. Students will leave the
-  workshop having brainstormed\, drafted\, and edited their main college es
- say.
-LOCATION:322
-ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
-END:VEVENT
 END:VCALENDAR
