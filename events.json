@@ -12072,7 +12072,7 @@
     "EventTag": "11883",
     "EventId": "dea5228a-29d2-47a6-adb7-63e373c86c78",
     "CreatedDate": "2026-05-22T10:22:03.097",
-    "ModifiedDate": "2026-12-03T11:59:47.493",
+    "ModifiedDate": "2026-12-04T13:16:41.313",
     "IsDeleted": false,
     "IsPrivate": false,
     "SiteId": "d3b75b85-9241-49ba-88c3-3c9b7f0d3269",
@@ -12096,10 +12096,10 @@
     },
     "Title": "All-Alumni and Parent of Alumni BBQ",
     "Description": "Join us on campus for the All-Alumni Reunion BBQ and a tour of campus. This family-friendly event is a great opportunity for alumni, current faculty and staff, former faculty and staff, and parents of alumni to reconnect, relax, and catch up with Hoppers from years past. For questions, email alumni@gds.org.",
-    "StartDateTime": "2027-05-15T15:00:00",
-    "SetUpStartDateTime": "2027-05-15T15:00:00",
-    "EndDateTime": "2027-05-15T17:00:00",
-    "BreakdownEndDateTime": "2027-05-15T17:00:00",
+    "StartDateTime": "2027-05-15T12:30:00",
+    "SetUpStartDateTime": "2027-05-15T12:30:00",
+    "EndDateTime": "2027-05-15T15:00:00",
+    "BreakdownEndDateTime": "2027-05-15T15:00:00",
     "IsAllDay": false,
     "SeriesType": 0,
     "OwnerId": "a3f44401-271c-4a9c-833c-b23c42957001",
@@ -12151,7 +12151,7 @@
     ],
     "Locations": [],
     "LocationDisplay": "LMS > LMS-Driveway",
-    "DateTimeDisplay": "May 15, 2027\n03:00 PM - 05:00 PM",
+    "DateTimeDisplay": "May 15, 2027\n12:30 PM - 03:00 PM",
     "CustomFieldValues": [
       {
         "CustomFieldTypeId": "985e45ad-fe1c-4d3c-8000-15e10377c673",
@@ -81319,118 +81319,6 @@
     "Locations": [],
     "LocationDisplay": "VIR > Virtual #01",
     "DateTimeDisplay": "June 19, 2026\n08:00 AM - 04:00 PM",
-    "CustomFieldValues": [
-      {
-        "CustomFieldTypeId": "1e3bce23-b4e0-440f-9cc1-29363ed17412",
-        "Value": "no",
-        "IsHidden": false
-      },
-      {
-        "CustomFieldTypeId": "9f9f881d-e307-4c91-9c25-3f10ff5b4cd8",
-        "Value": "n",
-        "IsHidden": false
-      },
-      {
-        "CustomFieldTypeId": "83ab1e6b-7945-4c18-9c27-4458002266e7",
-        "Value": "no",
-        "IsHidden": false
-      },
-      {
-        "CustomFieldTypeId": "e3d6a181-2165-44e1-9a56-5fabcf87fea4",
-        "Value": "yes",
-        "IsHidden": false
-      },
-      {
-        "CustomFieldTypeId": "2cc0c6a2-3491-4b4d-8ffb-d3b0c0488f50",
-        "Value": "no",
-        "IsHidden": false
-      }
-    ],
-    "SkipAvailabilityCheck": true,
-    "InsuranceExpiring": false,
-    "InsuranceExpired": false
-  },
-  {
-    "EventTag": "10527",
-    "EventId": "c8f7f25b-82f7-4f4e-9445-b67141f1da8b",
-    "CreatedDate": "2025-07-24T14:28:10.12",
-    "ModifiedDate": "2026-05-16T01:59:01.55",
-    "IsDeleted": false,
-    "IsPrivate": false,
-    "SiteId": "d3b75b85-9241-49ba-88c3-3c9b7f0d3269",
-    "AppId": "iiq",
-    "EventTypeId": "c200b5a0-e5b4-f942-e33b-ef04e7a39a56",
-    "EventType": {
-      "EventTypeId": "c200b5a0-e5b4-f942-e33b-ef04e7a39a56",
-      "CreatedDate": "2025-07-16T15:10:07.81",
-      "ModifiedDate": "2025-07-16T15:10:07.81",
-      "IsDeleted": false,
-      "SiteId": "d3b75b85-9241-49ba-88c3-3c9b7f0d3269",
-      "Name": "Calendar Date"
-    },
-    "EventStatusTypeId": "7beff483-d1e4-46b2-a590-7e0e16a8fe26",
-    "EventStatus": {
-      "EventStatusTypeId": "7beff483-d1e4-46b2-a590-7e0e16a8fe26",
-      "CreatedDate": "2022-09-17T07:16:53.76",
-      "ModifiedDate": "2022-09-17T07:16:53.76",
-      "IsDeleted": false,
-      "Name": "Approved"
-    },
-    "Title": "Summer@GDS Begins",
-    "Description": "Check out summer.gds.org for more information!",
-    "StartDateTime": "2026-06-15T08:00:00",
-    "SetUpStartDateTime": "2026-06-15T08:00:00",
-    "EndDateTime": "2026-06-15T16:00:00",
-    "BreakdownEndDateTime": "2026-06-15T16:00:00",
-    "IsAllDay": false,
-    "SeriesType": 0,
-    "OwnerId": "42f57935-c003-4bc2-a8d9-0f1a48301116",
-    "Owner": {
-      "UserId": "42f57935-c003-4bc2-a8d9-0f1a48301116",
-      "SiteId": "d3b75b85-9241-49ba-88c3-3c9b7f0d3269",
-      "Name": "Natalie Markley",
-      "FullName": "Natalie Markley",
-      "Initials": "NM",
-      "FirstName": "Natalie",
-      "LastName": "Markley",
-      "LocationId": "d5823aac-48bb-ef11-88cf-6045bdb6b1c8",
-      "PhotoId": "9000ebfd-d4ca-ef11-88cf-6045bdb03177",
-      "RoleId": "6d5fee76-e05e-43c0-b8e9-b8447746e505",
-      "SchoolIdNumber": "5263518",
-      "Email": "nmarkley@gds.org",
-      "Username": "nmarkley@gds.org",
-      "IsOnline": false,
-      "AuthenticatedBy": "googleSso",
-      "IsEmailVerified": false,
-      "IsDeleted": false
-    },
-    "IsReadOnly": false,
-    "ExternalId": "",
-    "LocationRooms": [
-      {
-        "SiteId": "d3b75b85-9241-49ba-88c3-3c9b7f0d3269",
-        "LocationRoomId": "b374fbe2-f96a-4d70-ab7d-e87b44d61b57",
-        "Name": "Virtual #01",
-        "NameFormatted": "Virtual #01",
-        "Icon": "fa fa-door-open",
-        "LocationId": "d5a5cb96-e742-f011-8f7d-000d3a0db550",
-        "LocationName": "Virtual",
-        "LocationAbbreviation": "VIR",
-        "LocationRoomTypeId": "308e9f29-e699-ec11-8617-f8e43b468024",
-        "LocationRoomStatusTypeId": "3fe8b003-1a65-4a41-8d63-73fb9f6c2970",
-        "Description": "Virtual/Remote Meeting #01",
-        "InternalNotes": "Virtual/Remote Meeting #01",
-        "IsAvailable": false,
-        "IsExternallyAvailable": false,
-        "NameSort": "Virtual #01",
-        "IsDeleted": false,
-        "CreatedDate": "2025-06-06T15:05:12.4",
-        "ModifiedDate": "2025-07-05T20:20:08.967"
-      }
-    ],
-    "Locations": [],
-    "LocationDisplay": "VIR > Virtual #01",
-    "DateTimeDisplay": "June 15, 2026\n08:00 AM - 04:00 PM",
     "CustomFieldValues": [
       {
         "CustomFieldTypeId": "1e3bce23-b4e0-440f-9cc1-29363ed17412",

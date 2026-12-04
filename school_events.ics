@@ -911,8 +911,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dea5228a-29d2-47a6-adb7-63e373c86c78@gds.incidentiq.com
 SUMMARY:All-Alumni and Parent of Alumni BBQ
-DTSTART;TZID=America/New_York:20270515T150000
-DTEND;TZID=America/New_York:20270515T170000
+DTSTART;TZID=America/New_York:20270515T123000
+DTEND;TZID=America/New_York:20270515T150000
 DESCRIPTION:Join us on campus for the All-Alumni Reunion BBQ and a tour 
  of campus. This family-friendly event is a great opportunity for alumni\, 
  current faculty and staff\, former faculty and staff\, and parents of alum
@@ -6250,15 +6250,6 @@ UID:6c575d48-416e-48c3-91f3-4b0faf6a483b@gds.incidentiq.com
 SUMMARY:Juneteenth
 DTSTART;TZID=America/New_York:20260619T080000
 DTEND;TZID=America/New_York:20260619T160000
-LOCATION:Virtual #01
-ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
-END:VEVENT
-BEGIN:VEVENT
-UID:c8f7f25b-82f7-4f4e-9445-b67141f1da8b@gds.incidentiq.com
-SUMMARY:Summer@GDS Begins
-DTSTART;TZID=America/New_York:20260615T080000
-DTEND;TZID=America/New_York:20260615T160000
-DESCRIPTION:Check out summer.gds.org for more information!
 LOCATION:Virtual #01
 ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
