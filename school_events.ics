@@ -895,8 +895,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:b45c7ef4-cf1c-47e5-b70d-df8dcbd17851@gds.incidentiq.com
 SUMMARY:Black Alumni Brunch
-DTSTART;TZID=America/New_York:20270516T110000
-DTEND;TZID=America/New_York:20270516T130000
+DTSTART;TZID=America/New_York:20270516T120000
+DTEND;TZID=America/New_York:20270516T140000
 LOCATION:Offsite #01
 ORGANIZER;CN=Maria Rodriguez:mailto:mrodriguez@gds.org
 END:VEVENT
@@ -911,22 +911,29 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dea5228a-29d2-47a6-adb7-63e373c86c78@gds.incidentiq.com
 SUMMARY:All-Alumni and Parent of Alumni BBQ
-DTSTART;TZID=America/New_York:20270515T123000
-DTEND;TZID=America/New_York:20270515T143000
-DESCRIPTION:[[Original Location: Lower Middle School\, 130 LMS Cafe - 42
- 03 Davenport St. NW\, Washington\, DC 20016\, Lower Middle School Building
- -Ground-130-Cafeteria (Dining) (350) [Projector\, Wall Mount Display (TV)]
- ]]
-LOCATION:122
+DTSTART;TZID=America/New_York:20270515T150000
+DTEND;TZID=America/New_York:20270515T170000
+DESCRIPTION:Join us on campus for the All-Alumni Reunion BBQ and a tour 
+ of campus. This family-friendly event is a great opportunity for alumni\, 
+ current faculty and staff\, former faculty and staff\, and parents of alum
+ ni to reconnect\, relax\, and catch up with Hoppers from years past. For q
+ uestions\, email alumni@gds.org.
+LOCATION:LMS-Driveway
 ORGANIZER;CN=Maria Rodriguez:mailto:mrodriguez@gds.org
 END:VEVENT
 BEGIN:VEVENT
 UID:0bf10a6e-c3e5-447a-bdd4-034c559f7a66@gds.incidentiq.com
-SUMMARY:Reunion Luncheon for the Class of 1977
+SUMMARY:Reunion Luncheon for Golden Graduates
 DTSTART;TZID=America/New_York:20270514T113000
 DTEND;TZID=America/New_York:20270514T130000
+DESCRIPTION:Members of the class of 1977 and before are invited to join 
+ us at 11:30 a.m. in the High School Library for the Golden Graduates Lunch
+ eon. Honoring the Class of 1977 and all alumni who have reached their 50-y
+ ear reunion milestone. This gathering is a wonderful opportunity to reconn
+ ect with classmates\, reminisce about your time together\, and toast this 
+ remarkable anniversary. For questions\, email alumni@gds.org.
 LOCATION:HS Library Quiet Side
-ORGANIZER;CN=Maria Rodriguez:mailto:mrodriguez@gds.org
+ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
 BEGIN:VEVENT
 UID:f0936bca-8338-4d0b-aa56-f39ebcf48759@gds.incidentiq.com
@@ -959,8 +966,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:8429f884-b690-4582-8140-4e0bb9c7f636@gds.incidentiq.com
 SUMMARY:7th & 8th Grade Arts Trips
-DTSTART;TZID=America/New_York:20270521T081500
-DTEND;TZID=America/New_York:20270521T153000
+DTSTART;TZID=America/New_York:20270514T081500
+DTEND;TZID=America/New_York:20270514T153000
 DESCRIPTION:7th and 8th Grade band and chorus members will attend a comp
  etition. More details will be shared as the date approaches. These student
  s will return to campus in the evening.\n \nThe 7th and 8th grade students
@@ -1027,8 +1034,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:aa3630df-2526-4b57-9068-723d72fe71c0@gds.incidentiq.com
 SUMMARY:7th & 8th Grade Visual Art Show Opening
-DTSTART;TZID=America/New_York:20270520T173000
-DTEND;TZID=America/New_York:20270520T183000
+DTSTART;TZID=America/New_York:20270513T173000
+DTEND;TZID=America/New_York:20270513T183000
 LOCATION:LMS-Campus
 ORGANIZER;CN=Maria Rodriguez:mailto:mrodriguez@gds.org
 END:VEVENT
@@ -1223,8 +1230,8 @@ END:VEVENT
 BEGIN:VEVENT
 UID:6fc35e6c-35c5-4fea-afcf-7ae7558d5eba@gds.incidentiq.com
 SUMMARY:8th Grade World Language Trip
-DTSTART;TZID=America/New_York:20270602T080000
-DTEND;TZID=America/New_York:20270602T134500
+DTSTART;TZID=America/New_York:20270428T080000
+DTEND;TZID=America/New_York:20270428T134500
 DESCRIPTION:8th Graders will travel off campus to attend cultural experi
  ences connected to their various world language classes.
 LOCATION:Offsite #01
@@ -1704,7 +1711,7 @@ ORGANIZER;CN=Maria Rodriguez:mailto:mrodriguez@gds.org
 END:VEVENT
 BEGIN:VEVENT
 UID:8159f28a-33b0-41f8-8e52-0c2cacd96842@gds.incidentiq.com
-SUMMARY:Parent Connect: Managing Anxious Feelings
+SUMMARY:Parent Connect:  (Virtual)
 DTSTART;TZID=America/New_York:20270315T120000
 DTEND;TZID=America/New_York:20270315T130000
 DESCRIPTION:Author and psychologist Dr. Samantha Sweeney will share\nstr
@@ -1979,11 +1986,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:3343e313-b0b5-4935-870a-616681957e55@gds.incidentiq.com
 SUMMARY:[PSA] Dinner with 12 Friends
-DTSTART;TZID=America/New_York:20270227T183000
-DTEND;TZID=America/New_York:20270227T213000
+DTSTART;TZID=America/New_York:20270220T183000
+DTEND;TZID=America/New_York:20270220T193000
 DESCRIPTION:Join the PSA for Dinner with 12 Friends.
 LOCATION:Offsite #01
-ORGANIZER;CN=Maria Rodriguez:mailto:mrodriguez@gds.org
+ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
 BEGIN:VEVENT
 UID:0cac41a7-357a-42b1-9d19-c48e3699c06c@gds.incidentiq.com
@@ -6253,18 +6260,6 @@ DTSTART;TZID=America/New_York:20260615T080000
 DTEND;TZID=America/New_York:20260615T160000
 DESCRIPTION:Check out summer.gds.org for more information!
 LOCATION:Virtual #01
-ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
-END:VEVENT
-BEGIN:VEVENT
-UID:3d30d8aa-f331-49d1-a330-a842b75478cf@gds.incidentiq.com
-SUMMARY:12th Grade Student College Essay Workshop
-DTSTART;TZID=America/New_York:20260612T080000
-DTEND;TZID=America/New_York:20260612T130000
-DESCRIPTION:This optional workshop provides rising seniors with an oppor
- tunity to kick-start work on their college essays. Students will leave the
-  workshop having brainstormed\, drafted\, and edited their main college es
- say.
-LOCATION:322
 ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
 END:VCALENDAR
