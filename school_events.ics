@@ -6214,43 +6214,4 @@ DESCRIPTION:Students will engage in fun activities \, explore the GDS ca
 LOCATION:LMS-Campus
 ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
-BEGIN:VEVENT
-UID:5cc03b04-5a41-46c2-ba86-929a945ba508@gds.incidentiq.com
-SUMMARY:Independence Day
-DTSTART;TZID=America/New_York:20260704T080000
-DTEND;TZID=America/New_York:20260704T160000
-LOCATION:Virtual #01
-ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
-END:VEVENT
-BEGIN:VEVENT
-UID:15d77578-776c-42ec-9ec6-37b04270c701@gds.incidentiq.com
-SUMMARY:Policy Institute Begins
-DTSTART;TZID=America/New_York:20260622T080000
-DTEND;TZID=America/New_York:20260622T160000
-DESCRIPTION:The Georgetown Day School Policy Institute is an incubator f
- or activism. For four weeks each summer\, High School students from across
-  the DMV learn about pressing social justice issues of global and/or natio
- nal importance by working with advocates\, engaging in direct conversation
-  with policymakers\, traveling to “ground zero” cities where the focus iss
- ue is most prevalent\, and building relationships with individuals at the 
- heart of the issue.
-LOCATION:Virtual #02
-ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
-END:VEVENT
-BEGIN:VEVENT
-UID:1d630ae8-f983-4988-85a5-5cf0650a5186@gds.incidentiq.com
-SUMMARY:Father's Day
-DTSTART;TZID=America/New_York:20260621T080000
-DTEND;TZID=America/New_York:20260621T160000
-LOCATION:Virtual #05
-ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
-END:VEVENT
-BEGIN:VEVENT
-UID:6c575d48-416e-48c3-91f3-4b0faf6a483b@gds.incidentiq.com
-SUMMARY:Juneteenth
-DTSTART;TZID=America/New_York:20260619T080000
-DTEND;TZID=America/New_York:20260619T160000
-LOCATION:Virtual #01
-ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
-END:VEVENT
 END:VCALENDAR
