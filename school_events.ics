@@ -23,6 +23,14 @@ TZNAME:EDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:276e0f43-ac18-4301-aefd-5b4531c9dbca@gds.incidentiq.com
+SUMMARY:Red Cross Blood Drive
+DTSTART;TZID=America/New_York:20270504T140000
+DTEND;TZID=America/New_York:20270504T180000
+LOCATION:HS Library Quiet Side
+ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
+END:VEVENT
+BEGIN:VEVENT
 UID:5efd539d-fb24-4da5-87c1-4887f5b6a1fc@gds.incidentiq.com
 SUMMARY:PSA Ice Skating and Hot Cocoa
 DTSTART;TZID=America/New_York:20261212T103000
@@ -1758,14 +1766,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:dcb104cd-5baa-4679-ab20-b93f2b5581c4@gds.incidentiq.com
 SUMMARY:High School Admitted Family Reception
-DTSTART;TZID=America/New_York:20270309T180000
-DTEND;TZID=America/New_York:20270309T193000
+DTSTART;TZID=America/New_York:20270302T180000
+DTEND;TZID=America/New_York:20270302T193000
 DESCRIPTION:Admitted High School parents/guardians and students are invi
  ted to meet school leadership\, faculty\, parents\, and students as you co
  ntinue to explore GDS as your child(ren)'s next school.\n \n For more info
  rmation\, please contact GDS Admissions at admissions@gds.org.
 LOCATION:220 HS Library (Full)
-ORGANIZER;CN=Maria Rodriguez:mailto:mrodriguez@gds.org
+ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
 BEGIN:VEVENT
 UID:936cd77f-6274-4e8b-a6ca-6d8084fad21e@gds.incidentiq.com
