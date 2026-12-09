@@ -1933,14 +1933,14 @@ END:VEVENT
 BEGIN:VEVENT
 UID:07b5c23f-c2a6-4add-8a77-460864e062ce@gds.incidentiq.com
 SUMMARY:High School Athletics Meet-and-Greet for Admitted Families
-DTSTART;TZID=America/New_York:20270303T183000
-DTEND;TZID=America/New_York:20270303T193000
+DTSTART;TZID=America/New_York:20270309T183000
+DTEND;TZID=America/New_York:20270309T193000
 DESCRIPTION:Admitted High School students and their parents/guardians ar
  e invited to our Athletics Meet & Greet. All teams will be represented\, a
  nd you will have the chance to meet coaches and players as you explore the
   many opportunities for student-athletes at GDS.
 LOCATION:L101 HS Turf Room
-ORGANIZER;CN=Maria Rodriguez:mailto:mrodriguez@gds.org
+ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
 BEGIN:VEVENT
 UID:dd3b2da4-e263-4350-b179-0eb2110a8c61@gds.incidentiq.com
