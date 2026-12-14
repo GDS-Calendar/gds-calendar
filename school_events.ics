@@ -2742,7 +2742,7 @@ SUMMARY:High School Jazz and Creative Music Concert
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T210000
 LOCATION:L200 HS Dance Studio
-ORGANIZER;CN=Maria Rodriguez:mailto:mrodriguez@gds.org
+ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
 BEGIN:VEVENT
 UID:7693c1eb-b53a-4ca0-ab20-fb1f511cceb7@gds.incidentiq.com
