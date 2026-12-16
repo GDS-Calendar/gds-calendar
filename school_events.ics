@@ -23,6 +23,16 @@ TZNAME:EDT
 END:DAYLIGHT
 END:VTIMEZONE
 BEGIN:VEVENT
+UID:bb5b0261-58da-4ee7-a881-2f7c8a318e07@gds.incidentiq.com
+SUMMARY:Former F/S and CPAL Luncheon
+DTSTART;TZID=America/New_York:20270416T113000
+DTEND;TZID=America/New_York:20270416T130000
+DESCRIPTION:Luncheon that brings together current parents who are alumni
+  (CPALs) and former faculty and staff.
+LOCATION:HS Library Quiet Side
+ORGANIZER;CN=Alissa Peruzzini:mailto:aperuzzini@gds.org
+END:VEVENT
+BEGIN:VEVENT
 UID:276e0f43-ac18-4301-aefd-5b4531c9dbca@gds.incidentiq.com
 SUMMARY:Red Cross Blood Drive
 DTSTART;TZID=America/New_York:20270504T140000
@@ -2693,10 +2703,10 @@ UID:2e41f28a-3672-46a0-a981-766849b58c96@gds.incidentiq.com
 SUMMARY:School is dismissed for Winter Break at 11:30am/12pm
 DTSTART;TZID=America/New_York:20261218T113000
 DTEND;TZID=America/New_York:20261218T120000
-DESCRIPTION:1st Bell (LS) @ 11:30 a.m.\; 2nd Bell (HS) @ 12:00 p.m. (noo
- n)\; 3rd Bell (LMS) @ 12:00 p.m. (noon)
+DESCRIPTION:1st Bell (LS PK-G2) @ 11:30 a.m.\; 2nd Bell (HS) @ 12:00 p.m
+ .\; 3rd Bell (LMS) @ 12:00 p.m.
 LOCATION:Virtual #01
-ORGANIZER;CN=Maria Rodriguez:mailto:mrodriguez@gds.org
+ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
 BEGIN:VEVENT
 UID:34d93608-66fb-455c-a67b-f2588eb8040a@gds.incidentiq.com
@@ -6201,24 +6211,6 @@ DESCRIPTION:All middle school parents are invited to meet their child's
  hool night\, parents can get a snapshot of their child's school day experi
  ence. Light refreshments will be served starting at 6:00 with formal progr
  amming beginning at 6:30 pm.
-LOCATION:LMS-Campus
-ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
-END:VEVENT
-BEGIN:VEVENT
-UID:527e81a1-8957-4c60-ae2d-a3e520c31793@gds.incidentiq.com
-SUMMARY:Grades 1-4 New Family Orientation
-DTSTART;TZID=America/New_York:20250902T081500
-DTEND;TZID=America/New_York:20250902T090000
-LOCATION:101 LMS Library
-ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
-END:VEVENT
-BEGIN:VEVENT
-UID:1a69bfe0-6ae1-4946-b2a3-61eefab25f8c@gds.incidentiq.com
-SUMMARY:Grades 1-4 New Student Orientation
-DTSTART;TZID=America/New_York:20250902T080000
-DTEND;TZID=America/New_York:20250902T094500
-DESCRIPTION:Students will engage in fun activities \, explore the GDS ca
- mpus\, and meet other new students.
 LOCATION:LMS-Campus
 ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
