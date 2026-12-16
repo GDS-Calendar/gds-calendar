@@ -51738,7 +51738,7 @@
       "SchoolIdNumber": "4011344",
       "Email": "yhernandez@gds.org",
       "Username": "yhernandez@gds.org",
-      "IsOnline": false,
+      "IsOnline": true,
       "AuthenticatedBy": "googleSso",
       "IsEmailVerified": false,
       "IsDeleted": false
