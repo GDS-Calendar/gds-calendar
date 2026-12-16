@@ -37664,7 +37664,7 @@
     "EventTag": "11670",
     "EventId": "0076bd62-0602-4910-b3e7-e911921815b4",
     "CreatedDate": "2026-05-18T15:36:33.037",
-    "ModifiedDate": "2026-12-13T19:44:26.437",
+    "ModifiedDate": "2026-12-15T15:04:10.327",
     "IsDeleted": false,
     "IsPrivate": false,
     "SiteId": "d3b75b85-9241-49ba-88c3-3c9b7f0d3269",
@@ -37719,30 +37719,28 @@
     "LocationRooms": [
       {
         "SiteId": "d3b75b85-9241-49ba-88c3-3c9b7f0d3269",
-        "LocationRoomId": "f0c49932-9456-457c-85c2-e5c7ec6dd85e",
-        "Name": "L200 HS Dance Studio",
-        "NameFormatted": "L200 HS Dance Studio",
+        "LocationRoomId": "7ea26d3d-dbf1-423e-bc3b-93fb6eef64c0",
+        "Name": "HS Black Box",
+        "NameFormatted": "HS Black Box",
         "Icon": "fa fa-door-open",
         "LocationId": "4317c9cc-4776-46ba-b2f6-9ee44ef8efc6",
         "LocationName": "High School",
         "LocationAbbreviation": "HS",
-        "LocationRoomTypeId": "5ffa1aca-d0d7-3c3b-2648-6bc0878b14e7",
+        "LocationRoomTypeId": "a9cf4559-f1f0-2b5f-8ea5-52e89428a6bd",
         "LocationRoomStatusTypeId": "3fe8b003-1a65-4a41-8d63-73fb9f6c2970",
-        "Area": 200,
-        "SeatingCapacity": 25,
-        "MaximumOccupancy": 25,
-        "Description": "Dance Studio",
-        "InternalNotes": "Dance Studio",
+        "SeatingCapacity": 200,
+        "MaximumOccupancy": 200,
+        "Description": "Black Box Gallery",
         "IsAvailable": false,
         "IsExternallyAvailable": false,
-        "NameSort": "L200 HS Dance Studio",
+        "NameSort": "HS Black Box",
         "IsDeleted": false,
-        "CreatedDate": "2025-07-11T00:26:24.87",
-        "ModifiedDate": "2025-08-07T18:48:22.683"
+        "CreatedDate": "2025-01-15T19:52:01.987",
+        "ModifiedDate": "2025-08-07T19:05:57.777"
       }
     ],
     "Locations": [],
-    "LocationDisplay": "HS > L200 HS Dance Studio",
+    "LocationDisplay": "HS > HS Black Box",
     "DateTimeDisplay": "December 15, 2026\n07:00 PM - 09:00 PM",
     "CustomFieldValues": [
       {
@@ -37782,7 +37780,7 @@
       }
     ],
     "SkipAvailabilityCheck": true,
-    "OverrideDateTime": "2026-12-13T19:39:00",
+    "OverrideDateTime": "2026-12-15T15:04:00",
     "OverrideUserId": "42f57935-c003-4bc2-a8d9-0f1a48301116",
     "OverrideUser": {
       "UserId": "42f57935-c003-4bc2-a8d9-0f1a48301116",

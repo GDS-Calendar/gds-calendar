@@ -2741,7 +2741,7 @@ UID:0076bd62-0602-4910-b3e7-e911921815b4@gds.incidentiq.com
 SUMMARY:High School Jazz and Creative Music Concert
 DTSTART;TZID=America/New_York:20261215T190000
 DTEND;TZID=America/New_York:20261215T210000
-LOCATION:L200 HS Dance Studio
+LOCATION:HS Black Box
 ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
 BEGIN:VEVENT
