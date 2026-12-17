@@ -6201,17 +6201,4 @@ DESCRIPTION:High School students are invited to the first dance of the y
 LOCATION:HS Black Box
 ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
 END:VEVENT
-BEGIN:VEVENT
-UID:5c903ea5-e5ae-459b-8b4c-2c884d60d521@gds.incidentiq.com
-SUMMARY:Middle School Curriculum Night
-DTSTART;TZID=America/New_York:20250911T183000
-DTEND;TZID=America/New_York:20250911T210000
-DESCRIPTION:All middle school parents are invited to meet their child's 
- teachers and learn more about our academic programming. At this back-to-sc
- hool night\, parents can get a snapshot of their child's school day experi
- ence. Light refreshments will be served starting at 6:00 with formal progr
- amming beginning at 6:30 pm.
-LOCATION:LMS-Campus
-ORGANIZER;CN=Natalie Markley:mailto:nmarkley@gds.org
-END:VEVENT
 END:VCALENDAR
